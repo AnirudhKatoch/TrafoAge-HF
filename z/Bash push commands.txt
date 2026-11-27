@@ -1,0 +1,4 @@
+cd /d E:\TrafoAge-HF
+git add .
+git commit -m "update"
+git push
